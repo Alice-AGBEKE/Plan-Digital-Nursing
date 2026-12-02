@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plant Digital Nursery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="header">
+      <h5>Plant Digital Nursery</h5>
+    <nav="NavBar">
+      <ul class="nav" id="nav">
+        <li><a href="#accueil" class="active">Accueil</a></li>
+        <li><a href="#parcours">Parcourir</a></li>
+        <li><a href="#suivi">Suivi</a></li>
+        <li><a href="#AgriTech">AgriTech</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page">
+
+
+    <section id="accueil" class="hero">
+      <div class="hero-text">
+        <h1><strong>De la graine au jeune plant</strong></h1>
+        <p>Découvrez les étapes de croissance de la tomate grâce à une expérience pédagogique interactive.</p>
+        <button id="exploreBtn" class="btn" type="button">Explorer le parcours</button>
+      </div>
+      <div id="hero-background" class="hero-background">
+      <img src="asset\videos\graine_background.gif" alt="video de la graine à la jeune plante"width=1372, height=400>
+      </div>
+    </section>
+
+
+    <section id="parcours" class="parcours-croissance">
+      <h2>Parcours de croissance</h2>
+      <p class="sous-titre">De la préparation de la planche jusqu'au repiquage,<br>découvrez les étapes de développement de la tomate.</p>
+      <div id="stepsList" class="steps">
+        <ol>
+          <li>Preparation du sol</li>
+            <img src="asset\images\Presparation sol 2.jpg" alt="Image de preparation du sol" width="206" heigth="181">
+          <li>Semi</li>
+            <img src="asset\images\semi3.jpg" alt="image de semi" width="210" heigth="205">
+          <li>Germination</li>
+            <img src="asset\images\Germination.jpg" alt="Image de la sortie du bourgon de tomate" width="210" heigth="198">
+          <li>Croissance</li>
+            <img src="asset\images\Croissance.jpg" alt="Image de la croissance des plants de tomate" width="203" heigth="180">
+          <li>Acclimatation</li>
+            <img src="asset\images\aclimatation.jpg" alt="Periode de durcicement et évolution de la plante" width="210" heigth="187">
+          <li>Repiquage</li>
+            <img src="asset\images\repicage.jpg" alt="Image de repiquage" width="210" heigth="175">
+        </ol>
+      </div>
+    </section>
+
+
+    <section id="suivi" class="suivi-pepiniere">
+      <h2>Suivi de la pépinière</h2>
+      <p>Observer, mesurer et comprendre l'évolution des jeunes plants de tomate.</p>
+
+      <div id="observation" class="suivi-observation">
+        <h4>Suivi et observation des plants</h4>
+        <img src="asset\images\scale.png" alt="image d'échelle" width="71" heigth="71">
+        <h2><strong>8,5 cm</strong></h2>
+      </div>
+
+      <div id="feuille" class="suivi-feuille">
+        <h4>Nombre de feuille</h4>
+        <img src="asset\images\icon_feuille-removebg-preview.png" alt="icon feuille" width="117" heigth="117">
+        <h2><strong>4</strong></h2>
+      </div>
+
+      <div id="temperature" class="suivi-temperature">
+        <h4>Température</h4>
+        <img src="asset\images\icon_temperature-removebg-preview.png" alt="Icon temperature" width="96" heigth="98">
+        <h2><strong>28° C</strong></h2>
+      </div>
+
+      <div id="humidite" class="suivi-humidite">
+        <h4>Humidité</h4>
+        <img src="asset\images\icon_humidité-removebg-preview.png" alt="icon humidite" width="88" heigth="88">
+        <h2><strong>68%</strong></h2>
+      </div>
+
+      <p class="note">*Ce sont des valeurs fictives</p>
+    </section>
+
+
+    <section id="agritech" class="agri-tech">
+      <h2>AGRITECH-L'agriculture à l'ère du numérique</h2>
+      <p>Découvrez comment les technologies numériques améliorent le suivi et la gestion de notre pépinière.</p>
+
+      <ol>
+        <li>Les capteurs intélligents</li>
+        <img src="asset\images\Capteur.jpg" alt="image d'un capteur" width="377" heigth="280">
+        <li>L'identification laser</li>
+        <img src="asset\images\etiquette.jpg" alt="instrument d'identification" width="332" heigth="280">
+        <li>Les drones agricoles</li>
+        <img src="asset\images\Drone.jpg" alt="image de drone qui survole une plantation" width="367" heigth="280">
+      </ol>
+    </section>
+
+  </main>
+
+
+  <footer id="contact" class="footer">
+    <div class="footer-inner">
+      <h3>Plant Digital Nursery</h3>
+      <p>Une expérience numérique pour découvrir la croissance des végétaux.</p>
+      <hr>
+      <h3>Contact</h3>
+      <ul class="contact-list">
+        <li><span aria-hidden="true">✉️</span> info@pdn.org</li>
+        <li><span aria-hidden="true">📞</span> +33 75 25 48 66 99 99</li>
+      </ul>
+      <hr>
+      <p id="copyright" class="copyright"></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
